@@ -6,6 +6,10 @@ Sur smartphone et tablette, glisse le doigt pour changer de vue ; sur ordinateur
 
 La carte détecte toute seule les batteries **Izypower / Isypower** ou **Zendure**, ainsi que le compteur réseau, le solaire, la voiture et le ballon.
 
+![Tableau de bord](images/tableau-de-bord.jpg)
+
+![Centrale Hydro](images/centrale-hydro.jpg)
+
 ## Installation
 
 **Home Assistant 2026.11 ou plus récent** : Paramètres → Marketplace → Ajouter depuis un lien → `https://github.com/Biwaire/Tazzdel-Biwaire-centrale-card`.
