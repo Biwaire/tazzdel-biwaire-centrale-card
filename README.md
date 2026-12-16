@@ -2,13 +2,9 @@
 
 Deux vues animées de **tazzdel** dans une carte Home Assistant : le **Tableau de bord** énergétique et la **Centrale Hydro**.
 
-Sur smartphone et tablette, glisse le doigt pour changer de vue ; sur ordinateur, clique sur la flèche sur le côté.
+Touche ou clique la flèche sur le côté pour changer de vue ; sur smartphone et tablette, tu peux aussi glisser le doigt. La carte retient la dernière page choisie sur chaque appareil (changer « Vue affichée en premier » reprend le dessus).
 
 La carte détecte toute seule les batteries **Izypower / Isypower** ou **Zendure**, ainsi que le compteur réseau, le solaire, la voiture et le ballon.
-
-![Tableau de bord](images/tableau-de-bord.jpg)
-
-![Centrale Hydro](images/centrale-hydro.jpg)
 
 ## Installation
 
